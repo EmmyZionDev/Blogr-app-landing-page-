@@ -1,0 +1,96 @@
+.Landing_Container {
+    width: 100%;
+    height: max-content;
+}
+
+.Future_Container3 {
+    width: 100%;
+    height: 100vh;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-top: 18%;
+ 
+}
+
+.Future_Wrapper3 {
+    width: 90%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.Future_Wrapper3 > h3 {
+    text-align: center;
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #325168;
+    font-weight: 500;
+}
+
+.Future_Content_Wrapper3 {
+    width: 100%;
+    height: 80%;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    
+
+   
+}
+
+.Future_Content_Container_Left3 {
+    width: 50%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+}     
+
+.Future_Content_side3{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+.Future_Content_side3 > h4 {
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #325168;
+    font-weight: 500;
+    margin-bottom: 0%;
+}
+
+.Future_Content_side3 > p {
+    font-size: 20px;
+    font-family: sans-serif;
+    color: #9A9B9E;
+    font-weight: 200;
+     margin-top: 0%;
+    line-height: 35px;
+}
+
+.Future_Content_Container_Right3 {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    
+}
+
+.Future_Content_Container_Right3 > img {
+    width: 1000px;
+    height: 800px;
+    position: absolute;
+    left: -22%;
+  
+   
+}

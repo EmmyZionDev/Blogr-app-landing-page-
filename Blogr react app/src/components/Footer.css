@@ -1,0 +1,228 @@
+.footer_container{
+    width: 100%;
+    height: 60vh;
+    background-color: #24242C;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    
+}
+.footer_container_wrapper{
+    width: 80%;
+    height: 100%;
+       border-radius: 0 100px 0 100px 0;
+    
+    
+}
+.list_container{
+    display: flex;
+    justify-content: space-between;
+
+}
+.list_holder{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    color: #ffffff;
+    font-family: UberMoveText, system-ui, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 30px;
+    margin-top: 30px;
+     cursor: pointer;
+
+}
+.h1_footer{
+    color: #FFFFFF;
+    font-family: UberMoveText, system-ui, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 24px;
+    margin-bottom: 20px;
+     cursor: default;
+   
+
+}
+.h1_footerh1{
+    font-size: 40px;
+}
+.Uber_footer{
+     color: #FFFFFF;
+    font-family: UberMove, UberMoveText, system-ui, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 112px;
+    cursor: pointer;
+
+}
+.Visit_help_center{
+    font-family: UberMoveText, system-ui, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1;
+    color: #FFFFFF;
+    cursor: pointer;
+    
+}
+.Visit_help_center:hover{
+    text-decoration: underline;
+   
+}
+.icon_holder{
+    color: #FFFFFF;
+    display: flex;
+    width: 80%;
+    
+    justify-content: space-between;
+    align-items: center;
+}
+.icon_left{
+ display: flex;
+ justify-content: space-between;
+ width: 40%;
+ cursor: pointer;
+ 
+ 
+}
+.icon_right{
+ display: flex;
+ padding: 20px;
+ gap: 10px;
+ cursor: pointer;
+}
+.fa-facebook:hover{
+    
+ width: 8%;
+ height: 5vh;
+ background-color: rgb(59, 58, 58);
+ border-radius: 8px;
+ align-items: center;
+ justify-content: center;
+ display: flex;
+
+}
+.fa-x-twitter:hover{
+    width: 8%;
+ height: 5vh;
+ background-color: rgb(59, 58, 58);
+ border-radius: 8px;
+ align-items: center;
+ justify-content: center;
+ display: flex;
+}
+.fa-youtube:hover{
+    width: 8%;
+ height: 5vh;
+ background-color: rgb(59, 58, 58);
+ border-radius: 8px;
+ align-items: center;
+ justify-content: center;
+ display: flex;
+}
+.fa-linkedin:hover{
+  width: 8%;
+ height: 5vh;
+ background-color: rgb(59, 58, 58);
+ border-radius: 8px;
+ align-items: center;
+ justify-content: center;
+ display: flex;
+}
+.fa-instagram:hover{
+    width: 8%;
+ height: 5vh;
+ background-color: rgb(59, 58, 58);
+ border-radius: 8px;
+ align-items: center;
+ justify-content: center;
+ display: flex;
+}
+
+
+.footer_img_container{
+   display: flex;
+   height: 15%;
+   width: 80vw;
+   margin-top: 30px;
+   gap: 12px;
+
+}
+.footer_imgg{
+ width: 100px;
+  cursor: pointer;
+}
+.end_footer{
+    display: flex;
+    color: #FFFFFF;
+     height: 15%;
+   width: 80vw;
+    margin-top: 30px;
+    justify-content: space-between;
+
+}
+.copy{
+    color: #AFAFAF;
+    font-family: UberMoveText, system-ui, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: normal;
+    font-size: 12px;
+    line-height: 20px;
+}
+.terms{
+    display: flex;
+    gap: 30px;
+    color: #AFAFAF;
+    font-family: UberMoveText, system-ui, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: normal;
+    font-size: 12px;
+    line-height: 20px;
+}
+@media (max-width: 768px) {
+  .footer_container_wrapper {
+    width: 90%;
+  }
+
+  .list_container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .list_holder {
+    align-items: flex-start;
+  }
+
+  .icon_holder {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .icon_left {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 10px;
+  }
+
+  .footer_img_container {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .footer_imgg {
+    width: 120px;
+  }
+
+  .end_footer {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .terms {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
